@@ -1,0 +1,104 @@
+{
+    "categorias": [
+      {
+        "nome": "Ação",
+        "produtos": [
+          {
+            "id": 1,
+            "nome": "Call of Duty: Modern Warfare II",
+            "descricao": "FPS intenso com multiplayer e campanha cinematográfica.",
+            "preco": 299.90,
+            "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202008/1301/raryqz0xAsk3HutslehRAW4A.png"
+          },
+          {
+            "id": 2,
+            "nome": "Devil May Cry 5",
+            "descricao": "Combate frenético com gráficos incríveis e personagens icônicos.",
+            "preco": 149.90,
+            "imagem": "https://img.redbull.com/images/c_crop,w_2000,h_1000,x_0,y_0/c_auto,w_1200,h_600/f_auto,q_auto/redbullcom/2019/03/08/6e46fb8b-2ab7-4fec-a20c-752669144667/dmc-5-arte"
+          }
+        ]
+      },
+  
+      {
+        "nome": "RPG",
+        "produtos": [
+          {
+            "id": 3,
+            "nome": "The Witcher 3: Wild Hunt",
+            "descricao": "RPG épico de mundo aberto com centenas de horas de conteúdo.",
+            "preco": 89.90,
+            "imagem": "https://t2.tudocdn.net/581091?w=1200&h=1200"
+          },
+          {
+            "id": 4,
+            "nome": "Elden Ring",
+            "descricao": "Aventura brutal em um mundo aberto criado por FromSoftware.",
+            "preco": 249.90,
+            "imagem": "https://www.game.co.uk/images/imgzoom/71/71389369_xxl.jpg"
+          }
+        ]
+      },
+  
+      {
+        "nome": "Esportes",
+        "produtos": [
+          {
+            "id": 5,
+            "nome": "FIFA 19",
+            "descricao": "O jogo de futebol mais jogado do mundo, agora com tecnologia HyperMotion V.",
+            "preco": 279.90,
+            "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSx1mupB6wZUH1J7K5GhvqXNgFn97Dpx35sW1iZ9lw0xzJGdtIZ9vP02d3kh8tPL5hnaEgjjNGvwdLcFJQ10kRUqNr6Rp0IMhz6-XdIRR5rtTxYNij_qQ59pTper7JXqrUPFM8eEhyHUdS/s1600/fifa-19-ultimate-team-kit%20(2).jpg"
+          },
+          {
+            "id": 6,
+            "nome": "NBA 2K24",
+            "descricao": "A simulação definitiva de basquete com gráficos de nova geração.",
+            "preco": 229.90,
+            "imagem": "https://d4n0y8dshd77z.cloudfront.net/listings/61470282/lg/img-1716970731-36f3bb68e355.jpg"
+          }
+        ]
+      },
+  
+      {
+        "nome": "Corrida",
+        "produtos": [
+          {
+            "id": 7,
+            "nome": "Forza Horizon 5",
+            "descricao": "Mundo aberto no México com centenas de carros reais.",
+            "preco": 199.90,
+            "imagem": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1551360/capsule_616x353.jpg?t=1746471508"
+          },
+          {
+            "id": 8,
+            "nome": "Need for Speed Heat",
+            "descricao": "Corridas urbanas, perseguições e personalização extrema.",
+            "preco": 149.90,
+            "imagem": "https://cdn1.epicgames.com/spt-assets/f4241a8649244c5693450ebda42f935b/need-for-speed-heat-1lhdh.jpg"
+          }
+        ]
+      },
+  
+      {
+        "nome": "Luta",
+        "produtos": [
+          {
+            "id": 9,
+            "nome": "Mortal Kombat 11",
+            "descricao": "A franquia lendária retorna com combates brutais.",
+            "preco": 159.90,
+            "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3023/kYTRYlKE7x4NA1ckFbLDJBp5.png"
+          },
+          {
+            "id": 10,
+            "nome": "Tekken 8",
+            "descricao": "Combate competitivo com gráficos produzidos na Unreal Engine 5.",
+            "preco": 299.90,
+            "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202212/1621/rCvLik1PKDSoCaEvTIx42H3Q.png"
+          }
+        ]
+      }
+    ]
+  }
+  

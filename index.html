@@ -1,0 +1,84 @@
+<!doctype html>
+
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="utf-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Loja de Jogos</title>
+
+
+
+
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+
+<header class="app-header">
+  <div class="brand">
+    <img src="./img/logo.jpg" alt="loja de jogo" class="logo">
+  </div>
+  <input id="search" class="search" placeholder="Buscar produto..." />
+</header>
+
+
+ 
+
+  <main class="app-main">
+
+    <nav id="categories" class="categories"></nav>
+
+ 
+
+    <section class="content">
+
+      <div id="grid" class="grid"></div>
+
+    </section>
+
+ 
+
+    <aside class="cart">
+
+      <h2>Seu Pedido</h2>
+
+      <div id="cartItems" class="cart-items"></div>
+
+      <div class="cart-footer">
+
+        <div class="totals">
+
+          <span>Total</span>
+
+          <strong id="total">R$ 0,00</strong>
+
+        </div>
+
+        <button id="checkout" class="checkout">Pagar</button>
+
+      </div>
+
+    </aside>
+
+  </main>
+
+ 
+
+  <div id="modal" class="modal hidden"></div>
+
+ 
+
+  <script src="renderer.js"></script>
+
+</body>
+
+</html>
+
+
+
